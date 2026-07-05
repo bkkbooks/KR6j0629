@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0629_000.yaml, hash: 'sha256:c24eee7f408cf180c817ee116a166048d274b951b55d52b28cb5c302a19222eb'}
-  - {seq: 1, filename: KR6j0629_001.yaml, hash: 'sha256:a1ed935f0f3fb62abd159634b9c45322a13ff0604fb92f828e696c809fcb3a5f'}
+  - {seq: 1, filename: KR6j0629_001.yaml, hash: 'sha256:b080d466512e22db7482027a12ab4df1c166a0d62358751a62c0f6690a81b239'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0629_001.markers.yaml, hash: 'sha256:d5938a3b91f5d3e8747104c53331ee112e31af05f69a68e302bbab892d14c3f2'}
+  - {seq: 0, role: markers, filename: assets/KR6j0629_000.markers.yaml, hash: 'sha256:e2a1a3869442df25663dfc5c165fd6ce90f80dbdedaf9d626285a0c209c7c3f0'}
+  - {seq: 1, role: markers, filename: assets/KR6j0629_001.markers.yaml, hash: 'sha256:eb4788aea33d5cc48bc1c3e28ba459ab49b424d80cc7773f7567adadc8e64eaf'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 智炬陀羅尼經一卷
   type: juan
   level: 1
-hash: sha256:a697eccc6974f2e5b589f8c916a88188ef474c5018857c80d72be423f89c1718
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e6aba2e9c074ad98cdfb848d04b04c53edfbb118d318f43ad73a52cf54731ccc
